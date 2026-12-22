@@ -1,0 +1,13 @@
+{
+  "name": "Schach mit Erklärung",
+  "short_name": "Schach",
+  "description": "Schach online gegen Freunde, gegen zwölf Bots und mit einem Trainer, der jeden Fehler erklärt.",
+  "lang": "de",
+  "id": "/games/schach/",
+  "start_url": "/games/schach/",
+  "scope": "/games/schach/",
+  "display": "standalone",
+  "background_color": "#2b2c2a",
+  "theme_color": "#1e1f1d",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

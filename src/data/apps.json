@@ -31,5 +31,16 @@
     "visibility": "all",
     "version": "0.11.1",
     "path": "/games/drei-fronten/"
+  },
+  {
+    "id": "schach",
+    "name": "Schach",
+    "type": "game",
+    "description": "Spiel online gegen Freunde oder gegen zwölf Bots. Ein Trainer erklärt dir jeden Fehler in einfachen Worten.",
+    "icon": "/app-icons/schach.svg",
+    "status": "beta",
+    "visibility": "all",
+    "version": "1.0.0",
+    "path": "/games/schach/"
   }
 ]

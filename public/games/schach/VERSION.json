@@ -1,0 +1,17 @@
+{
+  "id": "schach",
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "commit": "e17a314ffb923ab349012b31cbef9389160fa06b",
+  "files": {
+    "index.html": "35400c4e02c1ec85e3f0b76b4b3d29e8d18a6048709dce24cc9c33d54460aa00",
+    "engine.js": "5f2a2c1508e32ffd53127e4ae136479253681655ded317319660bd3820847670",
+    "coach.js": "3670d533b3757f7e80f09cb82b935e577da985379f6d74729fac10f14f80153b",
+    "net.js": "35499fd50eaf10e54475ca13ede0506d1962a91e8823a15b08c1293d1c79be16",
+    "puzzles.js": "9da3e96b76b959fa53d5e30a455ba9a3bdf3b328b90e8de708ec0fa0248396c0",
+    "app.js": "26495c3900bdd48346e79e5de8a606959fbfe088cdfe4820c0b06e79ebbffcf0",
+    "manifest.webmanifest": "d52818198802fa16e3155553654d45ff687aa30b06603db0cf6ee41c0d37e115",
+    "sw.js": "4a4c8472e45024f6a686748d3c7288be38040d312c5878681b220c21871bed1b",
+    "icon.svg": "aa4ac20be9f4d4a9fa013a8e48128801c9d7181470497be0ca3a0b7e1fada06a"
+  }
+}

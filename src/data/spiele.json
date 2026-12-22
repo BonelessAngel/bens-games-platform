@@ -155,5 +155,52 @@
       "board": "ruhm",
       "title": "Ruhm-Serie"
     }
+  },
+  "schach": {
+    "tagline": "Online gegen Freunde – und mit Trainer",
+    "intro": [
+      "Schick deinen Freunden einen Link und spielt sofort los, mit oder ohne Uhr. Ein Konto braucht dafür niemand.",
+      "Oder übe gegen zwölf Bots mit eigenem Stil. Wenn du einen Fehler machst, hält die Partie an: Dein Gegner erklärt dir in einfachen Worten, was schiefging, und du darfst es noch einmal versuchen."
+    ],
+    "features": [
+      "Online-Partien per Einladungslink oder Raum-Code, dazu die schnelle Suche",
+      "Bedenkzeit wählbar: ohne Uhr, 3+2, 5, 10 oder 15+10 Minuten",
+      "Remis anbieten, Revanche mit getauschten Farben und kurze Nachrichten",
+      "Zwölf Bots von Anfänger bis sehr stark, mit Kronen für deine Siege",
+      "Trainer: erklärt Fehler, gibt Tipps und zeigt den besseren Zug",
+      "228 Taktikaufgaben mit Wertung und Aufgabensturm auf Zeit",
+      "Partieanalyse mit Genauigkeit und Bewertungskurve"
+    ],
+    "controls": {
+      "pc": [
+        "Figur ziehen oder erst Figur, dann Zielfeld anklicken",
+        "Pfeiltasten blättern durch die Partie",
+        "Rechte Maustaste zeichnet Pfeile"
+      ],
+      "handy": [
+        "Hochkant halten",
+        "Figur antippen, dann Zielfeld antippen – oder ziehen"
+      ]
+    },
+    "images": [
+      {
+        "src": "/bilder/spiele/schach-1.jpg",
+        "alt": "Der Trainer erklärt einen groben Fehler: Die Dame steht ungedeckt",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "src": "/bilder/spiele/schach-2.jpg",
+        "alt": "Auswahl der zwölf Bots mit Kronen für besiegte Gegner",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "src": "/bilder/spiele/schach-3.jpg",
+        "alt": "Online-Raum am Handy mit Raum-Code und Knopf zum Teilen des Links",
+        "width": 430,
+        "height": 900
+      }
+    ]
   }
 }

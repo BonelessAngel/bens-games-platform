@@ -1,5 +1,18 @@
 [
   {
+    "app": "schach",
+    "version": "1.0",
+    "date": "2026-12-22",
+    "title": "Neues Spiel: Schach ♟️",
+    "points": [
+      "Online gegen Freunde: Link schicken und losspielen, auch ohne Konto",
+      "Zwölf Bots mit eigenem Stil, von Anfänger bis sehr stark",
+      "Ein Trainer erklärt jeden Fehler in einfachen Worten",
+      "228 Taktikaufgaben und Partieanalyse"
+    ],
+    "reinstall": false
+  },
+  {
     "app": "drei-fronten",
     "version": "0.11.1",
     "date": "2026-10-29",
